@@ -6,10 +6,10 @@ import AboutSection from '../components/AboutSection'
 
 const heroImg = '/images/hero2.jpg' // Local hero image for better control over composition and loading
 const couple1 = '/images/couple1.jpg' // Local image to ensure optimal cropping and aspect ratio
-const couple2 = 'images/couple3.jpg' // Local image for better quality and consistency
-const couple3 = '/images/couple2.jpg' // Reusing hero image for visual consistency; ideally should be a different image but kept for demo
-const portrait1 = '/images/couple.jpg' // Local portrait for better control over composition; ideally should be a different image but kept for demo
-const portrait2 = '/images/couple4.jpg' // Local portrait for better control; ideally should be a different image but kept for demo
+const couple2 = '/images/couple3.jpg' // Local image for better quality and consistency
+const couple3 = '/images/couple4.jpg' // Reusing hero image for visual consistency; ideally should be a different image but kept for demo
+const portrait1 = '/images/couple4.jpg' // Local portrait for better control over composition; ideally should be a different image but kept for demo
+const portrait2 = '/images/works/Nipuna&Dilki9.JPG' // Local portrait for better control; ideally should be a different image but kept for demo
 
 const fade = { hidden: { opacity: 0, y: 30 }, show: { opacity: 1, y: 0 } }
 
@@ -169,7 +169,7 @@ export default function Home() {
       {/* ─── CTA ─── */}
       <section style={{ position: 'relative', padding: 'clamp(4rem, 12vw, 10rem) clamp(1rem, 4vw, 2rem)', textAlign: 'center', overflow: 'hidden' }}>
         <div style={{ position: 'absolute', inset: 0 }}>
-          <img src={couple3} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'brightness(0.3)' }} />
+          <img src={portrait2} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'brightness(0.3)' }} />
         </div>
         <motion.div variants={fade} initial="hidden" whileInView="show" viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.9 }} style={{ position: 'relative' }}>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(0.55rem, 1.8vw, 0.65rem)', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: '1.5rem' }}>Begin Your Story</p>

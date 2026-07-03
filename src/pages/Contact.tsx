@@ -237,7 +237,7 @@ export default function Contact() {
 
           {/* Image */}
           <div style={{ overflow: 'hidden', marginBottom: 'clamp(2rem, 4vw, 3rem)' }}>
-            <img src={'/images/couple2.jpg'} alt="Couple" style={{ width: '100%', aspectRatio: '4/3', objectFit: 'cover' }} />
+            <img src={'/images/works/Vishmi&Migara2.jpg'} alt="Couple" style={{ width: '100%', aspectRatio: '4/3', objectFit: 'cover' }} />
           </div>
 
           {/* Contact info */}

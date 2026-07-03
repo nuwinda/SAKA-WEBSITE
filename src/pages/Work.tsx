@@ -7,6 +7,15 @@ const categories = ['All', 'Traditional', 'Engagement', 'Homecoming', 'Events', 
 // Album data: 10 images per couple
 const coupleAlbums: Record<string, { couple: string; location: string; year: string; images: string[] }> = {
 
+  'Nipuna & Dilki': {
+    couple: 'Nipuna & Dilki',
+    location: 'Kurunegala, Sri Lanka',
+    year: '2026 Sep',
+    images: [
+      '/images/works/Nipuna&Dilki1.JPG', '/images/works/Nipuna&Dilki2.JPG', '/images/works/Nipuna&Dilki3.JPG', '/images/works/Nipuna&Dilki4.JPG', '/images/works/Nipuna&Dilki5.JPG',
+      '/images/works/Nipuna&Dilki6.JPG', '/images/works/Nipuna&Dilki7.JPG', '/images/works/Nipuna&Dilki8.JPG', '/images/works/Nipuna&Dilki9.JPG', '/images/works/Nipuna&Dilki10.JPG',
+    ]
+  },
   'Darshana & Sachini': {
     couple: 'Darshana & Sachini',
     location: 'Ibbagamuwa, Sri Lanka',
@@ -146,6 +155,7 @@ const coupleAlbums: Record<string, { couple: string; location: string; year: str
 }
 
 const works = [
+  { id: 16, cat: 'Traditional', src: '/images/works/Nipuna&Dilki1.JPG', couple: 'Nipuna & Dilki', location: 'Kurunegala, Sri Lanka', year: '2025 Sep', aspect: '3/4' },
   { id: 15, cat: 'Traditional', src: '/images/works/Darshan&Sachini1.jpg', couple: 'Darshana & Sachini', location: 'Ibbagamuwa, Sri Lanka', year: '2026 Apr', aspect: '3/4' },
   { id: 14, cat: 'Engagement', src: '/images/works/Vishmi&Migara1.jpg', couple: 'Vishmi & Migara', location: 'Ibbagamuwa, Sri Lanka', year: '2026 Mar', aspect: '3/4' },
   { id: 13, cat: 'Engagement', src: '/images/works/Wikum&Sachini1.jpg', couple: 'Wikum & Sachini', location: 'Mawathagama, Sri Lanka', year: '2026 Mar', aspect: '3/4' },
